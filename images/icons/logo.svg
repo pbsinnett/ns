@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>NS Logo</title>
+
+  <path d="M 64 176 L 64 336 L 144 336 L 272 448 L 272 64 L 144 176 Z" fill="none" stroke="#ffffff" stroke-width="32" stroke-linejoin="round" />
+  <path d="M 332 124 L 472 68" fill="none" stroke="#ffffff" stroke-width="32" stroke-linecap="round" />
+  <path d="M 332 388 L 472 444" fill="none" stroke="#ffffff" stroke-width="32" stroke-linecap="round" />
+  <text x="398" y="306" fill="#ffffff" font-family="system-ui, sans-serif" font-size="160" font-weight="900" text-anchor="middle">NS</text>
+</svg>

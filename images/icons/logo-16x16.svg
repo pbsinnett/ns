@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Crisp Speaker</title>
+  <path d="M 4 40 L 32 40 L 64 8 L 64 120 L 32 88 L 4 88 Z" fill="#ffffff" stroke="#333333" stroke-width="8" stroke-linejoin="miter" shape-rendering="crispEdges" />
+  
+  <path d="M 96 28 Q 120 64 96 100" fill="none" stroke="#ffffff" stroke-width="24" stroke-linecap="square" />
+</svg>

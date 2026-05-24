@@ -1,0 +1,132 @@
+{
+  "enabled": true,
+  "masterVolume": 1.0,
+  "events": {
+    "navigationStart": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/start_navigation.ogg",
+      "originalFilename": "start_navigation.ogg"
+    },
+    "navigationComplete": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/complete_navigation.ogg",
+      "originalFilename": "complete_navigation.ogg"
+    },
+    "downloadStarted": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/download_started.ogg",
+      "originalFilename": "download_started.ogg"
+    },
+    "downloadHalfway": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/download_halfway.ogg",
+      "originalFilename": "download_halfway.ogg"
+    },
+    "downloadComplete": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/download_complete.ogg",
+      "originalFilename": "download_complete.ogg"
+    },
+    "downloadFailed": {
+      "enabled": true,
+      "volume": 0.7,
+      "file": "sounds/download_failed.ogg",
+      "originalFilename": "download_failed.ogg"
+    },
+    "downloadDangerous": {
+      "enabled": true,
+      "volume": 0.7,
+      "file": "sounds/download_dangerous.ogg",
+      "originalFilename": "download_dangerous.ogg"
+    },
+    "tabActivated": {
+      "enabled": true,
+      "volume": 0.8,
+      "file": "sounds/switch_tab.ogg",
+      "originalFilename": "switch_tab.ogg"
+    },
+    "tabCreated": {
+      "enabled": true,
+      "volume": 0.8,
+      "file": "sounds/tab_created.ogg",
+      "originalFilename": "tab_created.ogg"
+    },
+    "tabRemoved": {
+      "enabled": true,
+      "volume": 0.8,
+      "file": "sounds/tab_removed.ogg",
+      "originalFilename": "tab_removed.ogg"
+    },
+    "tabMovedLeft": {
+      "enabled": true,
+      "volume": 0.5,
+      "file": "sounds/tab_left.ogg",
+      "originalFilename": "tab_left.ogg"
+    },
+    "tabMovedRight": {
+      "enabled": true,
+      "volume": 0.5,
+      "file": "sounds/tab_right.ogg",
+      "originalFilename": "tab_right.ogg"
+    },
+    "tabHighlighted": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/tab_highlighted.ogg",
+      "originalFilename": "tab_highlighted.ogg"
+    },
+    "tabPinned": {
+      "enabled": true,
+      "volume": 0.8,
+      "file": "sounds/tab_pinned.ogg",
+      "originalFilename": "tab_pinned.ogg"
+    },
+    "tabUnpinned": {
+      "enabled": true,
+      "volume": 0.8,
+      "file": "sounds/tab_unpinned.ogg",
+      "originalFilename": "tab_unpinned.ogg"
+    },
+    "addedToGroup": {
+      "enabled": true,
+      "volume": 0.5,
+      "file": "sounds/added_to_group.ogg",
+      "originalFilename": "added_to_group.ogg"
+    },
+    "removedFromGroup": {
+      "enabled": true,
+      "volume": 0.5,
+      "file": "sounds/removed_from_group.ogg",
+      "originalFilename": "removed_from_group.ogg"
+    },
+    "windowCreated": {
+      "enabled": true,
+      "volume": 0.5,
+      "file": "sounds/window_created.ogg",
+      "originalFilename": "window_created.ogg"
+    },
+    "windowRemoved": {
+      "enabled": true,
+      "volume": 0.5,
+      "file": "sounds/window_removed.ogg",
+      "originalFilename": "window_removed.ogg"
+    },
+        "soundpackSwitched": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/soundpack_switched.ogg",
+      "originalFilename": "soundpack_switched.ogg"
+    },
+        "noSoundpack": {
+      "enabled": true,
+      "volume": 1.0,
+      "file": "sounds/no_soundpack.ogg",
+      "originalFilename": "no_soundpack.ogg"
+    }
+  }
+}

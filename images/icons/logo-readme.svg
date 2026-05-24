@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>NS Logo</title>
+  
+  <style>
+    /* Default to Dark Gray for Light Mode screens (like your current GitHub page) */
+    .ns-shape { fill: none; stroke: #333333; stroke-width: 32; stroke-linecap: round; stroke-linejoin: round; }
+    .ns-text { fill: #333333; font-family: system-ui, sans-serif; font-size: 160px; font-weight: 900; }
+    
+    /* Automatically switch to White for Dark Mode screens */
+    @media (prefers-color-scheme: dark) {
+      .ns-shape { stroke: #ffffff; }
+      .ns-text { fill: #ffffff; }
+    }
+  </style>
+
+  <path class="ns-shape" d="M 64 176 L 64 336 L 144 336 L 272 448 L 272 64 L 144 176 Z" />
+  <path class="ns-shape" d="M 332 124 L 472 68" />
+  <path class="ns-shape" d="M 332 388 L 472 444" />
+  <text class="ns-text" x="398" y="306" text-anchor="middle">NS</text>
+</svg>
