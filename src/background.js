@@ -179,15 +179,16 @@ chrome.windows.onCreated.addListener(() => handleEvent("windowCreated"));
 chrome.windows.onRemoved.addListener(() => handleEvent("windowRemoved"));
 
 // Download lifecycle
-chrome.downloads.onCreated.addListener((downloadItem) => {
-  // 1. Calculate how old the download is (in milliseconds)
-  const downloadAge = Date.now() - new Date(downloadItem.startTime).getTime();
-  
-  // 2. The Ghost Filter: If the download started more than 10 seconds ago, 
-  // it is a historical item loading on startup. Ignore it!
-  if (downloadAge > 10000) return;
 
-  // 3. Only trigger the start sound if it is actually in progress
+// 1. Create a targeted shield just for the downloads API
+let ignoreStartupDownloads = true;
+setTimeout(() => { ignoreStartupDownloads = false; }, 2000);
+
+chrome.downloads.onCreated.addListener((downloadItem) => {
+  // 2. Gag the initial data flush
+  if (ignoreStartupDownloads) return;
+
+  // 3. Ensure it's an active download
   if (downloadItem.state !== "in_progress") return;
 
   handleEvent("downloadStarted");

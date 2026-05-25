@@ -77,6 +77,10 @@ You don't need to open the options menu every time you want to switch up your au
 
 ## What's New
 
+### 1.10: Silence download sounds on startup
+
+* Fixed a bug causing the download started sound to play for all files in download history when launching the browser
+
 ### V1.05: Initial release!
 
 Not much to put here. Just have fun and enjoy! If there are any bugs, feel free to create  an issue.
